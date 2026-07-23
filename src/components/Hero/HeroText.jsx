@@ -27,7 +27,7 @@ function HeroText() {
       <div className="flex flex-col">
 
         {/* Subtitle */}
-        <div className="w-[350px] flex-shrink-0 relative left-12 flex flex-col">
+        <div className="w-[350px] flex-shrink-0 relative left-12 flex flex-col gap-0">
           
           <p className="uppercase tracking-[5px] text-violet-400 text-[14px] font-medium">
             DESIGN & PLANNING ENGINEER @ Fablab India Pvt Ltd
@@ -36,9 +36,9 @@ function HeroText() {
         </div>
 
         {/* Heading */}
-        <div className="w-[1000px] flex-shrink-0 relative left-5 flex flex-col mt-20">
+        <div className="w-[1000px] flex-shrink-0 relative left-5 flex flex-col mt-6">
 
-          <h1 className="text-white text-[40px] md:text-[72px] lg:text-[80px] font-black leading-[1.08] tracking-[-3px]">
+          <h1 className="text-white text-[40px] md:text-[50px] lg:text-[60px] font-black leading-[1.08] tracking-[-3px]">
             Product Design &
           </h1>
 

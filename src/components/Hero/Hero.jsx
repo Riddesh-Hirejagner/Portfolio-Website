@@ -14,7 +14,7 @@ function Hero() {
       <div className="relative z-10 max-w-[1500px] mx-auto px-20">
 
         {/* Hero Content */}
-        <div className="grid lg:grid-cols-[58%_42%] items-start gap-20 pt-20 pb-20">
+        <div className="grid lg:grid-cols-[35%_45%] items-start gap-10 pt-20 pb-20">
 
           {/* Left Side */}
           <div className="lg:pl-12">
